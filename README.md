@@ -23,4 +23,6 @@
 
 <h2>Data extraction</h2>
 
-<p></p>
+<p>The data collected from the sorting machine was organised in hundred of different files, one for each day the machine was working. The first step ot he cleaning process is to combine all files into one CSV-file that can be analysed. I have used written a Python script to make this process quick.</p>
+
+<p>The script checks every subfolder of the raw_data folder, checks for empty files or inconsistend format, and converts each file into a pandas dataframe, and adds all these dataframes into a list. It will subsequently concatenate all dataframes into a master dataframe, and finally export that dataframe in one combined CSV file. This file can now be cleaned in SQL.</p>
